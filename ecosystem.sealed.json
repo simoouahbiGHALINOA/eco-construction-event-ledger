@@ -1,0 +1,8 @@
+{
+  "algorithm": "aes-256-gcm",
+  "repository": "eco-construction-event-ledger",
+  "iv": "qSXXXIGK2UYgF_Cc",
+  "authTag": "fX_kc-uR_XJoLmcHtYN4hg",
+  "ciphertext": "3sPe-Cg1hz9sjv5nppgJ4a84_r511DiitGFt13QDoyWALcGNq-6fhttz5JyaOaQ-su7jBbnTkIEbRTagy3shLW1Ct_E_VncZqGnsqqFsQpKv4ml6f7rDvjuJdwH3rX9AXQNfWY1XiTSn3DurkbFMr1zfSdv7LMO1Z7IaT3lB-8jXeuKs3lHvVwBTu62WONTKUTnwgeDwTkSm9gQMzH57IsXgHcDi70qhi3Lzv4Re56Ifm9ZxJ_rIW-ho9UVX1QSw63hlz_c9Dp3SEjpzSTBXzOWmWSqCbfiAzMMFxmPPdSpZw-LVkZtet76Faffv7pbp6cP1TKlZtaG7N3cKoi8p4AYpJk_HzTRJ3g6PPWDrW-osZGoAb57-YhKBymwCMStLVCpXAeoQzKV_RaBbLafheSdcpE4rgGM4Qefq4B4UGEOYsvoEX2hnMBbZe0gYDQRNwygjZ1FxZV1Uv5RH75GzQ_JAXHYjL5hyIo2dKMpc_V9y0LogYglu-5gzIahlOu5QDWgUn_Vyqwwgpxzyc8TQd5Vczv7_uNcZnQDvCB35UKnQgTv0mtVrq03TmmgZtHDxW0mieXBzpNfrruKjkyW34TGvFxiypdWIf_St5VAFtl_v0shbMBgSobT_7_PaFwXWWNQt1cLgWs3V5qbEBx_NG7utO8NW4Ox0_HR5DaILBoT2SgmKZHFP6kru82JK8hOBg9Fu3HhP6_313YxwgmRBro9KCrQnGMJQLQkxWAHS4uXguVfnxTdXA7iMdgponwsPKxJ-3DQnp9rtQNcH0A",
+  "encryptedAt": "2026-12-11T05:46:40.021Z"
+}
