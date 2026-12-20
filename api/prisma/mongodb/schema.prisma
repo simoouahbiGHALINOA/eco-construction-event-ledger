@@ -41,6 +41,7 @@ model ProtectedUserSession {
   @@index([expiresAt])
   @@map("protected_user_sessions")
 }
+
 model EcosysConstructionEventLedgerDomainEvent {
   id                 String   @id @default(auto()) @map("_id") @db.ObjectId
   ecosystemProjectId String
